@@ -1,0 +1,53 @@
+/* =============================================
+   SA WeatherApp — style.css
+   All styling built in Phase 9 (Frontend Coding)
+   ============================================= */
+
+/* SA Colour System Variables */
+:root {
+  --colour-primary:   #1A7FC1;  /* Blue   — sky, clear weather, main UI  */
+  --colour-heat:      #F5A623;  /* Orange — sunshine, UV, hot temps       */
+  --colour-cloud:     #8A9BAE;  /* Grey   — overcast, storms, backgrounds */
+  --colour-rain:      #27AE60;  /* Green  — rain, humidity, good cond.    */
+  --colour-alert:     #E74C3C;  /* Red    — warnings only, use sparingly  */
+
+  /* Light mode backgrounds */
+  --colour-bg-primary:   #FFFFFF;
+  --colour-bg-secondary: #F0F7FF;
+  --colour-bg-card:      #EBF4FF;
+
+  /* Text */
+  --colour-text-primary:   #1A2332;
+  --colour-text-secondary: #555555;
+  --colour-text-muted:     #888888;
+}
+
+/* Dark mode variables */
+body.dark-mode {
+  --colour-bg-primary:   #1A2332;
+  --colour-bg-secondary: #1E2D42;
+  --colour-bg-card:      #1E2D42;
+  --colour-text-primary:   #E8F0FE;
+  --colour-text-secondary: #9AABB8;
+  --colour-text-muted:     #6A7D8A;
+}
+
+/* Base reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--colour-bg-secondary);
+  color: var(--colour-text-primary);
+}
+
+/* Placeholder styles — replaced in Phase 9 */
+h1 {
+  text-align: center;
+  padding: 40px;
+  color: var(--colour-primary);
+}

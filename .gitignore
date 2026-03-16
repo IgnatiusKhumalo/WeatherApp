@@ -1,0 +1,21 @@
+# =============================================
+# SA WeatherApp — .gitignore
+# Files listed here are NEVER uploaded to GitHub
+# =============================================
+
+# API key and sensitive config — NEVER upload
+config.js
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code settings
+.vscode/
+
+# Node modules (if added later)
+node_modules/
+
+# Logs
+*.log
